@@ -1,4 +1,4 @@
-- 👋 Hi, I’m Sushant Bandal
+- 👋 Hi, I’m Sushant 
 - 👀 I’m interested in web devlopment & generative Ai
 - 🌱 I’m currently learning app devlopment
 - 💞️ I’m looking to collaborate on ...
